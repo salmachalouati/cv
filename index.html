@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Salma Chalouati - Senior C++ Developer specializing in low-latency trading systems and market data processing. 8 years experience with Nasdaq UTP, Warsaw, Aquis exchanges.">
+    <meta name="keywords" content="C++ Developer, Low-Latency Trading, Market Data, High-Frequency Trading, Nasdaq, Salma Chalouati">
+    <meta property="og:title" content="Salma Chalouati - Senior C++ Developer">
+    <meta property="og:description" content="8 years experience in ultra-low-latency trading systems and market data processing">
     <title>Salma Chalouati - Senior C++ Developer</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -70,6 +73,12 @@
             padding: 20px;
             background: rgba(255,255,255,0.1);
             border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.15);
         }
 
         .stat-number {
@@ -102,6 +111,16 @@
             font-size: 1rem;
         }
 
+        .contact-item a {
+            color: #2c3e50;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: #3498db;
+        }
+
         .contact-item i {
             color: #3498db;
             font-size: 1.2rem;
@@ -130,6 +149,12 @@
             border-radius: 10px;
             padding: 30px;
             margin-bottom: 30px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .experience-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
         }
 
         .job-title {
@@ -153,6 +178,7 @@
             border-radius: 20px;
             display: inline-block;
             margin-bottom: 20px;
+            font-weight: 500;
         }
 
         .highlights {
@@ -168,6 +194,12 @@
             border-radius: 10px;
             text-align: center;
             border: 2px solid #e1e4e8;
+            transition: border-color 0.3s, transform 0.3s;
+        }
+
+        .highlight-box:hover {
+            border-color: #3498db;
+            transform: translateY(-3px);
         }
 
         .highlight-value {
@@ -210,6 +242,12 @@
             padding: 10px 20px;
             border-radius: 25px;
             font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: #2980b9;
+            transform: scale(1.05);
         }
 
         .cta-section {
@@ -219,6 +257,58 @@
             text-align: center;
             border-radius: 15px;
             margin-top: 50px;
+        }
+
+        .contact-box {
+            background: rgba(255,255,255,0.15);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-box h4 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .contact-method {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+
+        .contact-method:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-3px);
+        }
+
+        .contact-method i {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .contact-method a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            word-break: break-all;
+        }
+
+        .contact-method p {
+            margin-top: 5px;
+            font-size: 0.9rem;
+            opacity: 0.9;
         }
 
         .btn {
@@ -231,6 +321,7 @@
             font-weight: 600;
             margin: 10px;
             transition: all 0.3s;
+            font-size: 1.1rem;
         }
 
         .btn:hover {
@@ -258,6 +349,12 @@
             .content {
                 padding: 30px 20px;
             }
+            .contact-bar {
+                grid-template-columns: 1fr;
+            }
+            .contact-methods {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -284,7 +381,7 @@
                     <span class="stat-label">Global Exchanges</span>
                 </div>
                 <div class="stat-box">
-                    <span class="stat-number">5μs</span>
+                    <span class="stat-number">&lt;5μs</span>
                     <span class="stat-label">Latency Achieved</span>
                 </div>
                 <div class="stat-box">
@@ -297,11 +394,11 @@
         <div class="contact-bar">
             <div class="contact-item">
                 <i class="fas fa-envelope"></i>
-                <span>salma.chalouati@gmail.com</span>
+                <a href="mailto:salma.chalouati@gmail.com">salma.chalouati@gmail.com</a>
             </div>
             <div class="contact-item">
                 <i class="fas fa-phone"></i>
-                <span>+216 56 127 392</span>
+                <a href="tel:+21656127392">+216 56 127 392</a>
             </div>
             <div class="contact-item">
                 <i class="fas fa-map-marker-alt"></i>
@@ -309,7 +406,7 @@
             </div>
             <div class="contact-item">
                 <i class="fab fa-linkedin"></i>
-                <span>linkedin.com/in/chalouati-salma-427405a2</span>
+                <a href="https://www.linkedin.com/in/chalouati-salma-427405a2" target="_blank">LinkedIn Profile</a>
             </div>
             <div class="contact-item" style="color: #27ae60; font-weight: 600;">
                 <i class="fas fa-check-circle"></i>
@@ -341,7 +438,7 @@
                             <span>Messages/Day</span>
                         </div>
                         <div class="highlight-box">
-                            <span class="highlight-value">5μs</span>
+                            <span class="highlight-value">&lt;5μs</span>
                             <span>Latency</span>
                         </div>
                         <div class="highlight-box">
@@ -444,9 +541,29 @@
                     I'm actively seeking new opportunities in low-latency trading systems.<br>
                     Available immediately for full-time or contract positions.
                 </p>
-                <a href="mailto:salma.chalouati@gmail.com" class="btn">📧 Email Me</a>
-                <a href="CV-Salma-Chalouati.pdf" download class="btn">📄 Download CV</a>
-                <a href="https://www.linkedin.com/in/chalouati-salma-427405a2" target="_blank" class="btn">💼 LinkedIn</a>
+
+                <div class="contact-box">
+                    <h4>📬 Get In Touch</h4>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <a href="mailto:salma.chalouati@gmail.com">salma.chalouati@gmail.com</a>
+                                <p>Primary contact</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <a href="tel:+21656127392">+216 56 127 392</a>
+                                <p>WhatsApp available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="CV-Salma-Chalouati.pdf" download class="btn">📄 Download CV (PDF)</a>
+                <a href="https://www.linkedin.com/in/chalouati-salma-427405a2" target="_blank" class="btn">💼 LinkedIn Profile</a>
             </div>
         </div>
 
@@ -455,6 +572,9 @@
                 <strong>Salma Chalouati</strong> - Senior C/C++ Developer
             </p>
             <p>Low-Latency Trading Systems • Market Data • Exchange Connectivity</p>
+            <p style="margin-top: 15px; opacity: 0.8; font-size: 0.9rem;">
+                © 2024 • <a href="mailto:salma.chalouati@gmail.com" style="color: white; text-decoration: none;">Contact Me</a>
+            </p>
         </footer>
     </div>
 </body>
